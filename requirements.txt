@@ -1,0 +1,10 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+gradio
+accelerate
+datasets
+scikit-learn
+pandas
+numpy
